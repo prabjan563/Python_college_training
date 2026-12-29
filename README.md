@@ -1,72 +1,54 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Python%20for%20Machine%20Learning&fontSize=38&animation=fadeIn" width="100%" alt="Python for Machine Learning banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&text=PYTHON%20%E2%86%92%20ML&fontSize=56&fontColor=ffffff&desc=no%20talk.%20just%20code.&descAlignY=76" width="100%" alt="Python to ML. No talk, just code."/>
 
-<img src="https://github.com/prabjan563.png" width="150" alt="Prabjan Bhandari"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1500&color=8B949E&center=true&vCenter=true&width=500&lines=they+sleep.+i+debug.;errors%3F+expected.;still+here." alt="they sleep. i debug. errors? expected. still here."/>
 
-### Prabjan Bhandari
-**Universal Engineering and Science College**
+**prabjan bhandari** · universal engineering and science college
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Learning+Python+day+by+day;On+my+way+to+Machine+Learning;Code.+Practice.+Repeat." alt="Typing animation"/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![Last commit](https://img.shields.io/github/last-commit/prabjan563/Python_college_training)
-![Repo size](https://img.shields.io/github/repo-size/prabjan563/Python_college_training)
+![python](https://img.shields.io/badge/python-0d1117?style=for-the-badge&logo=python&logoColor=white)
+![jupyter](https://img.shields.io/badge/jupyter-0d1117?style=for-the-badge&logo=jupyter&logoColor=white)
+![aura](https://img.shields.io/badge/aura-%2B%2B%2B-0d1117?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📖 About
+### 🗿 about
 
-My code and practice work from college training in Python for machine learning.
+college training. python now, machine learning later. that's it.
 
-## 🗓️ Daily progress
+### 📁 the grind
 
-| Day | Topic | Files |
-|-----|-------|-------|
-| 1 | Input, output, operators, variable types, unit converter lab | [day1](day1/) |
-| 2 | Conditionals, loops, number guessing | [day2](day2/) |
+| day | what got done | proof |
+|:---:|---------------|:-----:|
+| 01 | input, operators, variables, unit converter | [open](day1/) |
+| 02 | conditionals, loops, number guessing | [open](day2/) |
 
-## 🗺️ Roadmap
+### 🎯 the plan
 
-- [x] Python basics: input, variables, operators
-- [x] Conditionals and loops
-- [ ] Functions, classes and file handling
-- [ ] NumPy and Pandas
-- [ ] Matplotlib and Seaborn
-- [ ] Data preprocessing
-- [ ] Supervised and unsupervised learning
-- [ ] Model evaluation and projects
+- [x] basics
+- [x] loops
+- [ ] functions and oop
+- [ ] numpy and pandas
+- [ ] visualization
+- [ ] machine learning
+- [ ] world domination (optional)
 
-## 🚀 Getting started
+### ⚙️ run it
 
 ```bash
 git clone https://github.com/prabjan563/Python_college_training.git
 cd Python_college_training
-pip install jupyter
-jupyter notebook
+python day1/unitconverter_lab1.py
 ```
 
-Run a script with `python day1/unitconverter_lab1.py`.
-
-## 📚 Resources
-
-- [Python documentation](https://docs.python.org/3/)
-- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html)
-- [Kaggle Learn](https://www.kaggle.com/learn)
-
-## 🤝 Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-prabjan563-181717?style=for-the-badge&logo=github)](https://github.com/prabjan563)
+---
 
 <div align="center">
 
-⭐ Star this repo if you find it useful!
+`star it. or don't.`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt=""/>
+[github.com/prabjan563](https://github.com/prabjan563)
 
 </div>
