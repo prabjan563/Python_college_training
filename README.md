@@ -17,6 +17,7 @@
 ### 🗿 about
 
 college training. python now, machine learning later. that's it.
+for lecture pdf [open](lecture_pdf/)
 
 ### 📁 the grind
 
@@ -24,6 +25,7 @@ college training. python now, machine learning later. that's it.
 |:---:|---------------|:-----:|
 | 01 | input, operators, variables, unit converter | [open](day1/) |
 | 02 | conditionals, loops, number guessing | [open](day2/) |
+| 03 | Dictionary , Sets , Strings , List , Tuple | [open](day3/) |
 
 ### 🎯 the plan
 
